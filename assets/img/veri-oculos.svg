@@ -1,0 +1,43 @@
+<svg width="540" height="320" viewBox="0 0 540 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="540" height="320" rx="48" fill="url(#paint0_linear)"/>
+  <g filter="url(#filter0_d)">
+    <path d="M120 170C120 170 154 116 216 112C278 108 312 166 312 166" stroke="url(#paint1_linear)" stroke-width="36" stroke-linecap="round"/>
+    <path d="M420 170C420 170 386 116 324 112C262 108 228 166 228 166" stroke="url(#paint2_linear)" stroke-width="36" stroke-linecap="round"/>
+    <path d="M220 158C244 162 248 198 228 210C208 222 176 214 160 198C144 182 156 154 182 148C202 144 210 156 220 158Z" fill="url(#paint3_linear)"/>
+    <path d="M316 158C292 162 288 198 308 210C328 222 360 214 376 198C392 182 380 154 354 148C334 144 326 156 316 158Z" fill="url(#paint4_linear)"/>
+    <rect x="258" y="156" width="24" height="12" rx="6" fill="#0AD5C1"/>
+    <rect x="244" y="138" width="52" height="12" rx="6" fill="#5C6CF3" opacity="0.6"/>
+  </g>
+  <defs>
+    <filter id="filter0_d" x="84" y="88" width="372" height="172" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="18"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.0431373 0 0 0 0 0.0941176 0 0 0 0 0.247059 0 0 0 0.16 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+    <linearGradient id="paint0_linear" x1="40" y1="40" x2="520" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2F4FF"/>
+      <stop offset="1" stop-color="#E1E6FF"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear" x1="120" y1="140" x2="312" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5C6CF3"/>
+      <stop offset="1" stop-color="#0AD5C1"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear" x1="420" y1="140" x2="228" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5C6CF3"/>
+      <stop offset="1" stop-color="#0AD5C1"/>
+    </linearGradient>
+    <linearGradient id="paint3_linear" x1="160" y1="146" x2="232" y2="212" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6B77F6"/>
+      <stop offset="1" stop-color="#0AD5C1"/>
+    </linearGradient>
+    <linearGradient id="paint4_linear" x1="376" y1="146" x2="304" y2="212" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6B77F6"/>
+      <stop offset="1" stop-color="#0AD5C1"/>
+    </linearGradient>
+  </defs>
+</svg>
